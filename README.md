@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm [Your Name]!
 
-<!--
-**MarcoDPhoenix26/MarcoDPhoenix26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+First Time Coding
 
-Here are some ideas to get you started:
+## Technical Skills
+- Not Yet (To be added soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+Coming soon!
+
+## Current Goals
+- Improve my programming skills.
+- Develop practical software projects.
+- Build real-world applications.
